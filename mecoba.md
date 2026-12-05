@@ -1,14 +1,14 @@
-Halo, saya [Nama Lengkap / Nama Panggilan]
+Halo, saya Gigih Tri Hidayat
 
-Terima kasih sudah mampir ke halaman ini. Saya adalah seorang [Profesi / Status, misal: Mahasiswa / Web Developer / Desainer] yang saat ini tinggal di [Kota/Daerah Anda].
+Terima kasih sudah mampir ke halaman ini. Saya adalah seorang Mahasiswa yang saat ini tinggal di Yogyakarta.
 
 Sehari-hari saya banyak menghabiskan waktu untuk mengerjakan proyek kreatif dan terus belajar hal-hal baru di bidang yang saya minati.
 
 Tentang Saya
 
-Saat ini saya sedang fokus mendalami [Bidang atau keahlian yang sedang dipelajari].
+Saat ini saya sedang fokus mendalami Ilmu di bidang Informatika.
 
-Kesibukan utama saya saat ini adalah di [Nama Perusahaan / Kampus / Komunitas].
+Kesibukan utama saya saat ini adalah di Kampus UPNVYK.
 
 Target terdekat saya tahun ini adalah [Target atau pencapaian yang ingin diraih].
 
